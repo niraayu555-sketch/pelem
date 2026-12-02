@@ -1,5 +1,14 @@
 [
 	{
+  		"tmdb_id": "801688",
+  		"title": "Kalki 2898 AD",
+  		"iframe": "https://player.abyssplayer.com/KRnOLpgQl",
+  		"sinopsis": "Di dunia masa depan yang hancur, penjelmaan akhir Dewa Wisnu bangkit selamatkan umat manusia dari kegelapan.",
+  		"genre": ["Aksi", "Fiksi Ilmiah", "Fantasi", "Drama"],
+  		"release_date": "2024-06-27",
+  		"country": "India"
+		},
+	{
   		"tmdb_id": "771",
   		"title": "Home Alone",
   		"iframe": "https://player.abyssplayer.com/pMNLYpNlw",
