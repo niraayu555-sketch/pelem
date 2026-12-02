@@ -1,5 +1,23 @@
 [
 	{
+  		"tmdb_id": "1255833",
+  		"title": "Whalefall",
+  		"iframe": "https://player.abyssplayer.com/oTqGXr8cF",
+  		"sinopsis": "Penyelam remaja jatuh ke laut, tertelan paus biru — oksigen menipis, ia harus cari jalan keluar cepat.",
+  		"genre": ["Thriller", "Petualangan", "Drama"],
+  		"release_date": "2026-08-07",
+  		"country": "Amerika Serikat"
+		},
+	{
+  		"tmdb_id": "1400940",
+  		"title": "Clayface",
+  		"iframe": "https://player.abyssplayer.com/IUZzwzhwi",
+  		"sinopsis": "Aktor hilang karir terpapar cairan kimia aneh, tubuhnya berubah jadi tanah liat & bisa meniru siapa saja.",
+  		"genre": ["Aksi", "Fiksi Ilmiah", "Kejahatan"],
+  		"release_date": "2026-09-11",
+  		"country": "Amerika Serikat"
+		},
+	{
   		"tmdb_id": "1458300",
   		"title": "The Mosquito Bowl",
   		"iframe": "https://player.abyssplayer.com/7K13r7hePT",
