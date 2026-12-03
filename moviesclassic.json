@@ -1,5 +1,14 @@
 [
 	{
+  		"tmdb_id": "420809",
+  		"title": "Maleficent: Mistress of Evil",
+  		"iframe": "https://player.abyssplayer.com/oUSEqEvBO",
+  		"sinopsis": "Pernikahan Aurora & Pangeran Phillip picu konflik, Maleficent hadapi Ratu Ingrith — perang antara dunia peri & manusia meletus.",
+  		"genre": ["Fantasi", "Aksi", "Petualangan", "Keluarga"],
+  		"release_date": "2019-10-18",
+  		"country": "Amerika Serikat"
+		},
+	{
   		"tmdb_id": "801688",
   		"title": "Kalki 2898 AD",
   		"iframe": "https://player.abyssplayer.com/KRnOLpgQl",
