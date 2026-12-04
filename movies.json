@@ -1,5 +1,23 @@
 [
 	{
+  		"tmdb_id": "1480665",
+  		"title": "The Hunchback: Soul of Paris",
+  		"iframe": "https://player.abyssplayer.com/oeQzu8Fiu",
+  		"sinopsis": "Paris 1830 — Quasimodo, pria bungkuk yang dijadikan inspirasi novel Victor Hugo, hidup di tengah kerusuhan & wabah kolera.",
+  		"genre": ["Drama", "Sejarah", "Romansa"],
+  		"release_date": "2026-11-27",
+  		"country": "Prancis"
+		},
+	{
+  		"tmdb_id": "1137888",
+  		"title": "The Man with the Bag",
+  		"iframe": "https://player.abyssplayer.com/FPjH5P7Hq",
+  		"sinopsis": "Tas ajaib Sinterklas dicuri elfo nakal, Kris Kringle bersama pencuri Vance lakukan perampokan selamatkan Natal.",
+  		"genre": ["Aksi", "Komedi", "Fantasi", "Keluarga"],
+  		"release_date": "2026-12-02",
+  		"country": "Amerika Serikat"
+		},
+	{
   		"tmdb_id": "1255833",
   		"title": "Whalefall",
   		"iframe": "https://player.abyssplayer.com/oTqGXr8cF",
