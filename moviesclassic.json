@@ -1,5 +1,23 @@
 [
 	{
+  		"tmdb_id": "693134",
+  		"title": "Dune: Part Two",
+  		"iframe": "https://player.abyssplayer.com/yMhWBm7s4A",
+  		"sinopsis": "Paul bersatu dengan Fremen balas dendam pada penghancur keluarganya. Pilih antara cinta atau nasib alam semesta.",
+  		"genre": ["Fiksi Ilmiah", "Petualangan", "Drama"],
+  		"release_date": "2024-03-01",
+  		"country": "Amerika Serikat"
+		},
+	{
+  		"tmdb_id": "577922",
+  		"title": "Dune",
+  		"iframe": "https://player.abyssplayer.com/kvjegZHsG",
+  		"sinopsis": "Paul Atreides & keluarga pindah ke Arrakis, planet gurih sumber rempah berharga. Kekuasaan & perang meletus.",
+  		"genre": ["Fiksi Ilmiah", "Petualangan", "Drama"],
+  		"release_date": "2021-10-22",
+  		"country": "Amerika Serikat"
+		},
+	{
   		"tmdb_id": "420809",
   		"title": "Maleficent: Mistress of Evil 2",
   		"iframe": "https://player.abyssplayer.com/oUSEqEvBO",
