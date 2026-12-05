@@ -1,5 +1,14 @@
 [
 	{
+		"tmdb_id": 1379537,
+		"title": "The Gallerist",
+		"iframe": "https://player.abyssplayer.com/Li0lKEWNe",
+		"sinopsis": "Seorang pemilik galeri seni terjebak skandal jenazah dijadikan pameran, dunia seni penuh tipu daya dan ambisi gelap.",
+		"genre": ["Komedi", "Kejahatan", "Drama"],
+		"release_date": "2026-12-04",
+		"country": "Amerika Serikat"
+		},
+	{
   		"tmdb_id": "1480665",
   		"title": "The Hunchback: Soul of Paris",
   		"iframe": "https://player.abyssplayer.com/oeQzu8Fiu",
