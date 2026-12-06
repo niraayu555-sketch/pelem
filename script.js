@@ -346,7 +346,7 @@ async function playMovie(tmdbId) {
         console.warn('⚠️ Gagal baca file JSON:', err);
     }
     if (!judulUrl) judulUrl = 'unknown';
-window.location.href = `alternate.html?id=${String(tmdbId).trim()}/${judulUrl}`;
+window.location.href = `watch.html?id=${String(tmdbId).trim()}/${judulUrl}`;
 }
 
 // ==============================================
