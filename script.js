@@ -345,11 +345,9 @@ async function playMovie(tmdbId) {
     } catch (err) {
         console.warn('⚠️ Gagal baca file JSON:', err);
     }
-    if (!judulUrl) {
-  judulUrl = semuaFilm.find(f=>String(f.tmdb_id)===String(tmdbId))?.title||'film';
-  judulUrl = judulUrl.toLowerCase().replace(/\s+/g,'-').replace(/[^a-z0-9-]/g,'');
+    if (!judulUrl) judulUrl = 'unknown';
+window.location.href = `alternate.html?id=${String(tmdbId).trim()}/${judulUrl}`;
 }
-window.location.href = `alternate.html?id=${String(tmdbId).trim()}/${judulUrl}`;}
 
 // ==============================================
 // ⌨️ Pencarian Film
