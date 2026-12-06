@@ -1,5 +1,32 @@
 [
 	{
+  		"tmdb_id": "899112",
+  		"title": "Violent Night",
+  		"iframe": "https://player.abyssplayer.com/pj6-1tBPg",
+  		"sinopsis": "Sinterklas tiba di rumah yang disandera penjahat, berubah jadi pahlawan kejam selamatkan anak & keluarga.",
+  		"genre": ["Aksi", "Komedi", "Liburan"],
+  		"release_date": "2022-12-02",
+  		"country": "Amerika Serikat"
+		},
+	{
+  		"tmdb_id": "771",
+  		"title": "Home Alone",
+  		"iframe": "https://player.abyssplayer.com/Ov9V0ouoj",
+  		"sinopsis": "Kevin tertinggal sendirian di rumah saat keluarga liburan, pasang jebakan konyol pertahankan rumah dari pencuri.",
+  		"genre": ["Komedi", "Keluarga"],
+  		"release_date": "1990-11-16",
+  		"country": "Amerika Serikat"
+		},
+	{
+  		"tmdb_id": "27205",
+  		"title": "Inception",
+  		"iframe": "https://player.abyssplayer.com/jm9tQrWfv",
+  		"sinopsis": "Pencuri masuk ke dalam mimpi orang lain curi rahasia, kini ditawari misi mustahil: tanamkan ide ke dalam pikiran.",
+  		"genre": ["Fiksi Ilmiah", "Aksi", "Petualangan", "Thriller"],
+  		"release_date": "2010-07-16",
+  		"country": "Amerika Serikat, Inggris"
+		},
+	{
   		"tmdb_id": "693134",
   		"title": "Dune: Part Two",
   		"iframe": "https://player.abyssplayer.com/yMhWBm7s4A",
