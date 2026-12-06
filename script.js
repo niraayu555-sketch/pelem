@@ -136,16 +136,14 @@ function initPromoNotifier() {
         }
         if (promoWatchBtn) {
             promoWatchBtn.onclick = function() {
-                closeNotifier();
-                const targetedId = latestMovie.tmdb_id || latestMovie.id;
-                if (targetedId) {
-                    simpanPosisiGulir();
-                    playMovie(targetedId);
-                } else if (latestMovie.iframe && videoPlayerContainer && playerArea) {
-                    videoPlayerContainer.style.display = 'block';
-                    playerArea.innerHTML = `<iframe src="${latestMovie.iframe}" width="100%" height="100%" frameborder="0" allowfullscreen></iframe>`;
-                }
-            };
+    closeNotifier();
+    const targetedId = latestMovie.tmdb_id || latestMovie.id;
+    if (targetedId) {
+        const judul = latestMovie.title ? latestMovie.title.trim().toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '') : 'film';
+        window.location.href = `alternate.html?id=${targetedId}/${judul}`;
+    }
+};
+
         }
         notifier.style.setProperty('display', 'flex', 'important');
         notifier.style.setProperty('position', 'fixed', 'important');
