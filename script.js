@@ -349,7 +349,7 @@ async function playMovie(tmdbId) {
   judulUrl = semuaFilm.find(f=>String(f.tmdb_id)===String(tmdbId))?.title||'film';
   judulUrl = judulUrl.toLowerCase().replace(/\s+/g,'-').replace(/[^a-z0-9-]/g,'');
 }
-window.location.href = `alternate.html?id=${String(tmdbId).trim()}/${judulUrl}`;
+window.location.href = `alternate.html?id=${String(tmdbId).trim()}/${judulUrl}`;}
 
 // ==============================================
 // ⌨️ Pencarian Film
