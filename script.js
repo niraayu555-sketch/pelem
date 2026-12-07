@@ -343,7 +343,7 @@ async function playMovie(tmdbId) {
     } catch (err) {
         console.warn('⚠️ Gagal baca file JSON:', err);
     }
-    if (!judulUrl) judulUrl = 'unknown';
+    if (!judulUrl) judulUrl = 'not-updaate-yet';
 window.location.href = `watch.html?id=${String(tmdbId).trim()}/${judulUrl}`;
 }
 
