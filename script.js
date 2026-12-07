@@ -343,7 +343,7 @@ break;
 } catch (err) {
 console.warn('⚠️ Gagal baca file JSON:', err);
 }
-if (!judulUrl) judulUrl = 'unknown';
+if (!judulUrl) judulUrl = 'media-not-found';
 window.location.href = `watch.html?id=${String(tmdbId).trim()}/${judulUrl}`;
 }
 // ==============================================
