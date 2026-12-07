@@ -323,30 +323,29 @@ async function toggleSection(event, index, section) {
 // 🔍 Putar / Arahkan ke Halaman Tonton
 // ==============================================
 async function playMovie(tmdbId) {
-    if (!tmdbId) return;
-    let judulUrl = '';
-    try {
-        for (const file of JSON_FILES) {
-            const res = await fetch(file, { cache: "no-store" });
-            if (res.ok) {
-                const daftarFilm = await res.json();
-                const ketemu = daftarFilm.find(f => {
-                    if (!f.tmdb_id) return false;
-                    return String(f.tmdb_id).trim() === String(tmdbId).trim() || Number(f.tmdb_id) === Number(tmdbId);
-                });
-                if (ketemu && ketemu.title) {
-                    judulUrl = ketemu.title.trim().toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '').substring(0, 50);
-                    break;
-                }
-            }
-        }
-    } catch (err) {
-        console.warn('⚠️ Gagal baca file JSON:', err);
-    }
-    if (!judulUrl) judulUrl = 'unknown';
+if (!tmdbId) return;
+let judulUrl = '';
+try {
+for (const file of JSON_FILES) {
+const res = await fetch(file, { cache: "no-store" });
+if (res.ok) {
+const daftarFilm = await res.json();
+const ketemu = daftarFilm.find(f => {
+if (!f.tmdb_id) return false;
+return String(f.tmdb_id).trim() === String(tmdbId).trim() || Number(f.tmdb_id) === Number(tmdbId);
+});
+if (ketemu && ketemu.title) {
+judulUrl = ketemu.title.trim().toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '').substring(0, 50);
+break;
+}
+}
+}
+} catch (err) {
+console.warn('⚠️ Gagal baca file JSON:', err);
+}
+if (!judulUrl) judulUrl = 'unknown';
 window.location.href = `watch.html?id=${String(tmdbId).trim()}/${judulUrl}`;
 }
-
 // ==============================================
 // ⌨️ Pencarian Film
 // ==============================================
