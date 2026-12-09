@@ -1,5 +1,23 @@
 [
 	{
+  		"tmdb_id": "872585",
+  		"title": "Oppenheimer",
+  		"iframe": "https://player.abyssplayer.com/CeQbhrrk4",
+  		"sinopsis": "Fisikawan J. Robert Oppenheimer memimpin proyek rahasia untuk menciptakan bom atom pertama di dunia.",
+  		"genre": ["Sejarah", "Drama", "Biografi"],
+  		"release_date": "2023-07-21",
+  		"country": "Amerika Serikat, Inggris Raya"
+		},
+	{
+  		"tmdb_id": "24428",
+  		"title": "The Avengers",
+  		"iframe": "https://player.abyssplayer.com/wr0ooMZeh",
+  		"sinopsis": "Nick Fury mengumpulkan tim pahlawan super untuk melindungi Bumi dari invasi alien yang dipimpin Loki.",
+  		"genre": ["Aksi", "Petualangan", "Fiksi Ilmiah"],
+  		"release_date": "2012-05-04",
+  		"country": "Amerika Serikat"
+		},
+	{
   		"tmdb_id": "899112",
   		"title": "Violent Night",
   		"iframe": "https://player.abyssplayer.com/pj6-1tBPg",
