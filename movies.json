@@ -1,5 +1,23 @@
 [
 	{
+  		"tmdb_id": "1402181",
+  		"title": "Scene",
+  		"iframe": "https://player.abyssplayer.com/wb7rMFGmmy",
+  		"sinopsis": "Sutradara menyelidiki kejadian aneh di lokasi syuting, rahasia masa lalu terbongkar satu per satu.",
+  		"genre": ["Thriller", "Misteri"],
+  		"release_date": "2026",
+  		"country": "India"
+		},
+	{
+  		"tmdb_id": "791523",
+  		"title": "Wildwood",
+  		"iframe": "https://player.abyssplayer.com/yBVnP5qIZ",
+  		"sinopsis": "Prue McKeel masuk hutan terlarang Wildwood selamatkan adiknya yang dicuri gagak misterius.",
+  		"genre": ["Animasi", "Petualangan", "Keluarga", "Fantasi"],
+  		"release_date": "2026-12-04",
+  		"country": "Amerika Serikat"
+		},
+	{
 		"tmdb_id": 1379537,
 		"title": "The Gallerist",
 		"iframe": "https://player.abyssplayer.com/Li0lKEWNe",
