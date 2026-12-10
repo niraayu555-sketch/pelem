@@ -1,5 +1,14 @@
 [
 	{
+  		"tmdb_id": "858035",
+  		"title": "Klara and the Sun",
+  		"iframe": "",
+  		"sinopsis": "Robot kecerdasan buatan Klara dengan kecerdasan luar biasa menunggu pembeli, hingga akhirnya dipilih dan belajar arti menjadi manusia.",
+  		"genre": ["Drama", "Fiksi Ilmiah"],
+  		"release_date": "2026-02-27",
+  		"country": "Inggris Raya, Amerika Serikat"
+		},
+	{
   		"tmdb_id": "1402181",
   		"title": "Scene",
   		"iframe": "https://player.abyssplayer.com/wb7rMFGmmy",
