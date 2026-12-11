@@ -1,5 +1,14 @@
 [
 	{
+  		"tmdb_id": "1242898",
+  		"title": "Predator: Badland",
+  		"iframe": "https://player.abyssplayer.com/ITo7HWGgO",
+  		"sinopsis": "Pasukan elit dikirim ke hutan terpencil, mereka diburu pemburu luar angkasa Predator yang mematikan.",
+  		"genre": ["Aksi", "Horor", "Fiksi Ilmiah", "Petualangan"],
+  		"release_date": "2025-08-15",
+  		"country": "Amerika Serikat"
+		},
+	{
   		"tmdb_id": "872585",
   		"title": "Oppenheimer",
   		"iframe": "https://player.abyssplayer.com/CeQbhrrk4",
