@@ -1,5 +1,14 @@
 [
 	{
+  		"tmdb_id": "479",
+  		"title": "Shaft",
+  		"iframe": "https://player.abyssplayer.com/OLMO37hLw",
+  		"sinopsis": "John Shaft, detektif tangguh, kembali membersihkan kota dari kejahatan, melawan rasial dan kekuasaan korup.",
+  		"genre": ["Aksi", "Kejahatan", "Thriller"],
+  		"release_date": "2000-06-16",
+  		"country": "Amerika Serikat"
+		},
+	{
   		"tmdb_id": "1242898",
   		"title": "Predator: Badland",
   		"iframe": "https://player.abyssplayer.com/ITo7HWGgO",
