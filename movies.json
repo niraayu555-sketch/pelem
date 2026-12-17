@@ -1,5 +1,23 @@
 [
 	{
+  		"tmdb_id": "1286656",
+  		"title": "I Play Rocky",
+  		"iframe": "https://player.abyssplayer.com/ivx8gAXlR",
+  		"sinopsis": "Kisah nyata perjuangan Sylvester Stallone, yang menolak jual naskah Rocky kecuali dia sendiri yang mainkan peran utamanya.",
+  		"genre": ["Drama", "Sejarah"],
+  		"release_date": "2026-11-06",
+  		"country": "Amerika Serikat"
+		},
+	{
+  		"tmdb_id": "1381273",
+  		"title": "Paper Tiger",
+  		"iframe": "https://player.abyssplayer.com/_oGSNQbbU",
+  		"sinopsis": "Dua bersaudara terlibat skema berbahaya, terjebak di dunia mafia Rusia dan ikatan keluarga mulai hancur.",
+  		"genre": ["Kejahatan", "Drama", "Thriller"],
+  		"release_date": "2026-11-13",
+  		"country": "Amerika Serikat, Italia, Brasil"
+		},
+	{
   		"tmdb_id": "1623160",
   		"title": "Proxies",
   		"iframe": "https://player.abyssplayer.com/qIHzDKCww",
