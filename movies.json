@@ -1,5 +1,23 @@
 [
 	{
+  		"tmdb_id": "1389765",
+  		"title": "Batman: Knightfall Part 2 — Knightquest",
+  		"iframe": "https://player.abyssplayer.com/NA4SMkuj_",
+  		"sinopsis": "Bruce Wayne lumpuh karena Bane, Jean‑Paul Valley (Azrael) mengambil alih kostum Batman dengan cara yang jauh lebih kejam.",
+  		"genre": ["Aksi", "Petualangan", "Animasi", "Kejahatan"],
+  		"release_date": "2026-12-15",
+  		"country": "Amerika Serikat"
+		},
+	{
+  		"tmdb_id": "1317410",
+  		"title": "Tristes Tropiques",
+  		"iframe": "https://player.abyssplayer.com/MEPBNClgp",
+  		"sinopsis": "Pembunuh muda yang dilatih di hutan hujan saling tidak percaya saat mereka bersumpah melakukan balas dendam berdarah.",
+  		"genre": ["Aksi", "Kejahatan", "Thriller"],
+  		"release_date": "2026-11-25",
+  		"country": "Korea Selatan"
+		},
+	{
   		"tmdb_id": "656908",
   		"title": "Ramayana: Rise of a Legend",
   		"iframe": "https://player.abyssplayer.com/8ArpbkkAy",
