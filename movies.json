@@ -1,5 +1,14 @@
 [
 	{
+  		"tmdb_id": "656908",
+  		"title": "Ramayana: Rise of a Legend",
+  		"iframe": "https://player.abyssplayer.com/8ArpbkkAy",
+  		"sinopsis": "Kisah epik sang pangeran Rama, pernikahannya dengan Sita, serta pengasingan yang memulai perjalanan legendaris.",
+  		"genre": ["Aksi", "Petualangan", "Fantasi"],
+  		"release_date": "2026-11-05",
+  		"country": "India, Inggris Raya"
+		},
+	{
   		"tmdb_id": "1286656",
   		"title": "I Play Rocky",
   		"iframe": "https://player.abyssplayer.com/ivx8gAXlR",
