@@ -1,5 +1,14 @@
 [
 	{
+  		"tmdb_id": "129",
+  		"title": "Spirited Away",
+  		"iframe": "https://player.abyssplayer.com/28TibmJmx",
+  		"sinopsis": "Chihiro terjebak di dunia roh, orang tuanya berubah menjadi babi, ia harus berjuang menyelamatkan mereka.",
+  		"genre": ["Animasi", "Fantasi", "Keluarga", "Petualangan"],
+  		"release_date": "2001-07-20",
+  		"country": "Jepang"
+		},
+	{
   		"tmdb_id": "120",
   		"title": "The Lord of the Rings: The Fellowship of the Ring",
   		"iframe": "https://player.abyssplayer.com/78OAgxAOI",
