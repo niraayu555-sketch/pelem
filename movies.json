@@ -1,5 +1,32 @@
 [
 	{
+  		"tmdb_id": "1458099",
+  		"title": "The Only Living Pickpocket in New York",
+  		"iframe": "https://player.abyssplayer.com/uMycTi6MI",
+  		"sinopsis": "Harry, pencopet tua, berjuang bertahan hidup di New York yang sudah berubah drastis di era digital.",
+  		"genre": ["Kejahatan", "Drama", "Thriller"],
+  		"release_date": "2026-10-30",
+  		"country": "Amerika Serikat"
+		}, 
+	{
+  		"tmdb_id": "1117898",
+  		"title": "The Cat in the Hat",
+  		"iframe": "https://player.abyssplayer.com/bloEoXA2g",
+  		"sinopsis": "Kucing bertopi ditugaskan menghibur dua saudara yang sedang berjuang menyesuaikan diri di kota baru.",
+  		"genre": ["Animasi", "Komedi", "Fantasi", "Keluarga"],
+  		"release_date": "2026-11-06",
+  		"country": "Amerika Serikat"
+		},
+	{
+  		"tmdb_id": "940009",
+  		"title": "Ray Gunn",
+  		"iframe": "https://player.abyssplayer.com/JQQ4e96UR",
+  		"sinopsis": "Detektif swasta Raymond Gunn terlibat kasus misterius tentang alien, pembunuhan, dan bintang multimedia Venus Nova.",
+  		"genre": ["Animasi", "Fiksi Ilmiah", "Kejahatan", "Misteri"],
+  		"release_date": "2026-12-02",
+  		"country": "Amerika Serikat"
+		},
+	{
   		"tmdb_id": "1389765",
   		"title": "Batman: Knightfall Part 2 — Knightquest",
   		"iframe": "https://player.abyssplayer.com/NA4SMkuj_",
