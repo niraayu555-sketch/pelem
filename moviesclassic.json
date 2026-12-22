@@ -1,5 +1,14 @@
 [
 	{
+  		"tmdb_id": "120",
+  		"title": "The Lord of the Rings: The Fellowship of the Ring",
+  		"iframe": "https://player.abyssplayer.com/78OAgxAOI",
+  		"sinopsis": "Frodo harus membawa Cincin Satu ke Gunung Doom untuk menghancurkannya sebelum jatuh ke tangan Sauron.",
+  		"genre": ["Petualangan", "Fantasi", "Aksi"],
+  		"release_date": "2001-12-18",
+  		"country": "Selandia Baru, Amerika Serikat"
+		},
+	{
   		"tmdb_id": "772",
   		"title": "Home Alone 2: Lost in New York",
   		"iframe": "https://player.abyssplayer.com/XnfwdLV0F",
