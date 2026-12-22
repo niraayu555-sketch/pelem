@@ -1,5 +1,14 @@
 [
 	{
+  		"tmdb_id": "772",
+  		"title": "Home Alone 2: Lost in New York",
+  		"iframe": "https://player.abyssplayer.com/XnfwdLV0F",
+  		"sinopsis": "Kevin tersesat sendirian di New York, dan harus berhadapan kembali dengan dua pencuri jahat yang pernah ia kalahkan.",
+  		"genre": ["Komedi", "Keluarga", "Petualangan"],
+  		"release_date": "1992-11-20",
+  		"country": "Amerika Serikat"
+		},
+	{
   		"tmdb_id": "497698",
   		"title": "Black Widow",
   		"iframe": "https://player.abyssplayer.com/Sldx8ttD4",
