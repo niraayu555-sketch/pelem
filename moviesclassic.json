@@ -1,5 +1,23 @@
 [
 	{
+  		"tmdb_id": "508",
+  		"title": "Love Actually",
+  		"iframe": "https://player.abyssplayer.com/z-TXHBTjQx",
+  		"sinopsis": "Sepuluh kisah cinta yang saling terkait terjadi di London dalam sebulan sebelum hari Natal.",
+  		"genre": ["Komedi", "Romansa", "Drama"],
+  		"release_date": "2003-11-21",
+  		"country": "Inggris Raya, Amerika Serikat"
+		},
+	{
+  		"tmdb_id": "10719",
+  		"title": "Elf",
+  		"iframe": "https://player.abyssplayer.com/4cQNlm-LI",
+  		"sinopsis": "Buddy dibesarkan sebagai peri di Kutub Utara, lalu pergi ke New York untuk mencari ayah kandungnya.",
+  		"genre": ["Komedi", "Keluarga", "Fantasi"],
+  		"release_date": "2003-11-07",
+  		"country": "Amerika Serikat"
+		},
+	{
   		"tmdb_id": "129",
   		"title": "Spirited Away",
   		"iframe": "https://player.abyssplayer.com/28TibmJmx",
