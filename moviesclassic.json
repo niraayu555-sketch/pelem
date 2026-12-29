@@ -1,5 +1,14 @@
 [
 	{
+  		"tmdb_id": "1083968",
+  		"title": "Locked",
+  		"iframe": "https://player.abyssplayer.com/O3_AeZwIe",
+  		"sinopsis": "Pencuri masuk ke SUV mewah, tanpa sadar ia terjebak dalam jebakan mematikan yang dikendalikan dari jarak jauh oleh pemilik mobil.",
+  		"genre": ["Horor", "Thriller"],
+  		"release_date": "2025-03-21",
+  		"country": "Amerika Serikat, Kanada"
+		},
+	{
   		"tmdb_id": "508",
   		"title": "Love Actually",
   		"iframe": "https://player.abyssplayer.com/z-TXHBTjQx",
