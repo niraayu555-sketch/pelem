@@ -1,5 +1,14 @@
 [
 	{
+  		"tmdb_id": "609972",
+  		"title": "Paranormal Activity: Next of Kin",
+  		"iframe": "https://player.abyssplayer.com/8ceIIS_cq",
+  		"sinopsis": "Pembuat film dokumenter Margot pergi ke komunitas Amish terpencil untuk mencari ibunya yang hilang, lalu ia temukan rahasia mengerikan.",
+  		"genre": ["Horor", "Misteri"],
+  		"release_date": "2021-10-29",
+  		"country": "Amerika Serikat"
+		},
+	{
   		"tmdb_id": "1083968",
   		"title": "Locked",
   		"iframe": "https://player.abyssplayer.com/O3_AeZwIe",
