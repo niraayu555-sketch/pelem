@@ -1,5 +1,23 @@
 [
 	{
+  		"tmdb_id": "617126",
+  		"title": "The Fantastic Four: First Steps",
+  		"iframe": "https://player.abyssplayer.com/_ZkG1p-d6",
+  		"sinopsis": "Keluarga super Fantastic Four harus melindungi bumi dari ancaman kosmik Galactus di dunia retro‑futuristik tahun 1960an.",
+ 		"genre": ["Aksi", "Petualangan", "Fiksi Ilmiah"],
+  		"release_date": "2025-07-24",
+  		"country": "Amerika Serikat"
+		},
+	{
+  		"tmdb_id": "674",
+  		"title": "Harry Potter and the Goblet of Fire",
+  		"iframe": "https://player.abyssplayer.com/0BMqRJ6Hm",
+  		"sinopsis": "Nama Harry keluar dari Piala Api, ia ikut Turnamen Triwizard, tanda kembalinya Voldemort mulai terlihat.",
+  		"genre": ["Petualangan", "Fantasi"],
+  		"release_date": "2005-11-16",
+  		"country": "Inggris Raya, Amerika Serikat"
+		},
+	{
   		"tmdb_id": "609972",
   		"title": "Paranormal Activity: Next of Kin",
   		"iframe": "https://player.abyssplayer.com/8ceIIS_cq",
