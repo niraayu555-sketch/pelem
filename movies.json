@@ -1,5 +1,41 @@
 [
 	{
+  		"tmdb_id": "1300968",
+  		"title": "The Hunger Games: Sunrise on the Reaping",
+  		"iframe": "https://player.abyssplayer.com/Ou72-g0xv",
+  		"sinopsis": "Haymitch Abernathy berkompetisi di Games ke‑50, ajang Quarter Quell, saat ia mulai melawan kekuasaan Capitol.",
+  		"genre": ["Aksi", "Petualangan", "Fiksi Ilmiah"],
+  		"release_date": "2026-11-20",
+  		"country": "Amerika Serikat"
+		},
+	{
+  		"tmdb_id": "1400336",
+  		"title": "Focker‑in‑Law",
+  		"iframe": "https://player.abyssplayer.com/6CADuuN6K",
+  		"sinopsis": "Henry Focker hendak menikahi Olivia, mantan negosiator sandera yang keras kepala, lalu kekacauan keluarga pun pecah.",
+  		"genre": ["Komedi", "Romansa"],
+  		"release_date": "2026-11-25",
+  		"country": "Amerika Serikat"
+		},
+	{
+  		"tmdb_id": "1567605",
+  		"title": "Ebenezer",
+  		"iframe": "https://player.abyssplayer.com/vMT65EmMy",
+  		"sinopsis": "Ebenezer Scrooge yang kikir dikunjungi roh‑roh Natal, memaksanya menghadapi masa lalu dan berjuang untuk kesempatan kedua.",
+  		"genre": ["Fantasi", "Komedi", "Drama"],
+  		"release_date": "2026-11-13",
+  		"country": "Amerika Serikat, Inggris Raya"
+		},
+	{
+  		"tmdb_id": "1248832",
+  		"title": "Digger",
+  		"iframe": "https://player.abyssplayer.com/eRtqegcoL",
+  		"sinopsis": "Miliarder minyak paling kuat di dunia berusaha membuktikan dirinya sebagai penyelamat umat manusia sebelum bencana yang ia ciptakan menghancurkan segalanya.",
+  		"genre": ["Drama", "Komedi"],
+  		"release_date": "2026-10-02",
+  		"country": "Amerika Serikat"
+		},
+	{
   		"tmdb_id": "1601174",
   		"title": "Chelot",
   		"iframe": "https://player.abyssplayer.com/LMixZtRJC",
